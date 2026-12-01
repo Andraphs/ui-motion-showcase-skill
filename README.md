@@ -13,8 +13,8 @@ ui-motion-showcase/
     └── production-and-audio-rules.md
 ```
 
-- **`SKILL.md`** — Alur produksi 6 tahap berurutan (*Audit Kode & Design Tokens* → *Voice-First Script siap copy-paste ElevenLabs & Storyboard Gate* → *Build Terpusat di Remotion* → *Visual Self-Check & Zero Layout Shift* → *3-Layer Audio Lock, Auto Re-Timing & Mixing* → *Final Render 60fps Supersampling 2K/4K*).
-- **`references/production-and-audio-rules.md`** — **20 Hukum Produksi Universal 2.5D** (*anti-AI slop*), mencakup fisika gerak & kamera 2.5D, transisi *shape-morph* & *color-flood*, rotasi warna latar adaptif (*Dark/Light Mode*), koreografi kursor, *Action-Driven Layout Shift*, *Safe-Area Guard*, disiplin SFX terdeduplikasi, *Zero DOM Reflow*, *1:1 Component Proportion Lock*, *In-Place Zoom & Content-Populated Morph*, rotasi layout tipografi, hingga *Vector Text Sharpness Lock*.
+- **`SKILL.md`** — Alur produksi 6 tahap berurutan (*Audit Kode, Design Tokens & Anti-Hallucination Guardrail* → *Voice-First Script siap copy-paste ElevenLabs & Storyboard Hybrid / One-Take Canvas Gate* → *Build Terpusat di Remotion* → *Visual Self-Check & Zero Layout Shift* → *3-Layer Audio Lock, Auto Re-Timing & Broadcast Mastering -16 LUFS* → *Final Render 60fps Supersampling 2K/4K*).
+- **`references/production-and-audio-rules.md`** — **31 Hukum Produksi Universal 2.5D** (*anti-AI slop*), mencakup fisika gerak & kamera 2.5D, transisi *shape-morph* & *color-flood*, rotasi warna latar adaptif (*Dark/Light Mode*), koreografi kursor, *Action-Driven Layout Shift*, *Safe-Area Guard*, disiplin SFX organik terdeduplikasi, *Zero DOM Reflow*, *1:1 Component Proportion Lock*, *Vector Text Sharpness Lock*, **Penyutradaraan Hybrid (Editorial Kinetic Interludes, Logo-Masked Text Slide, Portal Blur-Through Wipe)**, **Strict Anti-Hallucination**, **Caret-Riding & Shimmer-to-Result**, **One-Take Continuous Canvas**, **Broadcast Audio Mastering (-16 LUFS & VO Ducking)**, hingga **Dynamic Object-Locked Camera Tracking (`<CameraRig>`)**.
 
 ## Cara Memasang
 
